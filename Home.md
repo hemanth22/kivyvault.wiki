@@ -77,3 +77,9 @@ if __name__ == "__main__":
 ```bash
 python -m pip install fastapi uvicorn blowfish pycryptodome pycryptodomex
 ```
+
+## How to run encryption python program
+
+```shell
+python main.py
+```

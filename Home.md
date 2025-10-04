@@ -75,5 +75,5 @@ if __name__ == "__main__":
 ## Requirements to run above encryption / decryption
 
 ```python
-pip install fastapi uvicorn blowfish pycryptodomex
+pip install fastapi uvicorn blowfish pycryptodome pycryptodomex
 ```

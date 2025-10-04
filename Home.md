@@ -23,3 +23,9 @@ pywin32==311
 requests==2.32.5
 urllib3==2.5.0
 ```
+
+## How to run the vault program
+
+```
+python main.py
+```

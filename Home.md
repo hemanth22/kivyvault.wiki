@@ -1,6 +1,3 @@
-Welcome to the kivyvault wiki!
-
-
 # Welcome to the kivyvault wiki!
 
 ## requirements.txt

@@ -1,7 +1,7 @@
 Welcome to the kivyvault wiki!
 
 
-# What are the requirements for this kivy project
+# Welcome to the kivyvault wiki!
 
 ## requirements.txt
 ```
